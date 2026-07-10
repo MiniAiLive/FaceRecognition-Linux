@@ -10,7 +10,7 @@ Check the likelihood that two faces belong to the same person. You will get a co
 > **Note**
 >
 > - Our SDK is fully on-premise, processing all happens on hosting server and no data leaves server.
-
+## If you want to try with Docker, please go to [Here](https://github.com/MiniAiLive/FaceRecognition-Docker)
 ## Table of Contents
 
 - [Installation Guide](#installation-guide)
