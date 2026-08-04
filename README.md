@@ -33,7 +33,7 @@ Check the likelihood that two faces belong to the same person. You will get a co
 
    Download the Server installer for your operating system from the following link:
    
-   [Download the On-premise Server Installer](https://drive.google.com/file/d/1DQ1epQVPMQOMBJs_6f-UsJb7Z3bd-jhk/view?usp=sharing)
+   [Download the On-premise Server Installer](https://drive.google.com/file/d/1ZQbnV35oBgt2FMsqb4B8WFftj-F8mnJr/view?usp=drive_link)
 
 2. **Install the On-premise Server:**
 
